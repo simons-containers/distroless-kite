@@ -1,6 +1,6 @@
 {
   "kite": {
-    "version": "0.18.0",
+    "version": "0.20.0",
     "purl": "pkg:generic/kite",
     "release": {
       "url_pattern": "https://github.com/kite-org/kite/releases/download/v{version}/kite-{version}-linux-amd64.tar.gz"
